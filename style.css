@@ -1,0 +1,100 @@
+/* General Base Configuration */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0; padding: 0;
+    color: #333;
+    background-color: #f4f6f9;
+}
+header, footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav {
+    background-color: #334155;
+    display: flex;
+    justify-content: center;
+    gap: 15px; padding: 10px;
+    position: sticky; top: 0;
+    z-index: 10;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Page Constraints Layout */
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+section {
+    margin-bottom: 40px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 20px;
+}
+section:last-child {
+    border: none;
+}
+h2 {
+    color: #1e293b;
+    border-left: 4px solid #2563eb;
+    padding-left: 10px;
+}
+
+/* Card Flex Blocks */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.card {
+    flex: 1;
+    min-width: 250px;
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    border-radius: 6px;
+}
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Table Matrix Setup */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background-color: #f1f5f9;
+}
+
+/* Colors for placement numbers */
+.highlight { text-align: center; }
+.highlight h3 { font-size: 2rem; margin: 5px 0; color: #10b981; }
+.highlight.blue h3 { color: #2563eb; }
+.highlight.gray h3 { color: #475569; }
+
+/* Simple mobile layout shift */
+@media (max-width: 600px) {
+    .grid { flex-direction: column; }
+    .container { margin: 10px; padding: 15px; }
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Engineering Department</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Department of Computer Engineering</h1>
+        <p>Building the Future of Technology</p>
+    </header>
+
+    <nav>
+        <a href="#faculty">Faculty</a>
+        <a href="#labs">Laboratories</a>
+        <a href="#syllabus">Syllabus</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#placements">Placements</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="faculty">
+            <h2>Faculty Members</h2>
+            <input type="text" id="facultySearch" placeholder="Search faculty by name or specialization...">
+            <div class="grid" id="facultyGrid">
+                <div class="card faculty-member">
+                    <h3>Dr. Aradhana Vora</h3>
+                    <p><strong>Designation:</strong> Head of Department</p>
+                    <p><strong>Specialization:</strong> Artificial Intelligence & Bio-Informatics</p>
+                </div>
+                <div class="card faculty-member">
+                    <h3>Prof. Rajesh Kumar</h3>
+                    <p><strong>Designation:</strong> Assistant Professor</p>
+                    <p><strong>Specialization:</strong> Computer Networks & Security</p>
+                </div>
+                <div class="card faculty-member">
+                    <h3>Dr. Amit Sharma</h3>
+                    <p><strong>Designation:</strong> Associate Professor</p>
+                    <p><strong>Specialization:</strong> Data Structures & Algorithms</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="labs">
+            <h2>Department Laboratories</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Advanced Computing Lab</h3>
+                    <p>Equipped with high-performance computing setups for training AI, Machine Learning, and Big Data projects.</p>
+                </div>
+                <div class="card">
+                    <h3>Web Technologies Lab</h3>
+                    <p>Dedicated ecosystem for mastering HTML5, CSS3, JavaScript, Full-Stack frameworks, and Cloud architectures.</p>
+                </div>
+                <div class="card">
+                    <h3>Database Systems Lab</h3>
+                    <p>Focused space for training relational databases, SQL optimization, and database administration tools.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="syllabus">
+            <h2>Course Syllabus</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>Semester Focus</th>
+                        <th>Core Subjects</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1st Year</td>
+                        <td>Fundamentals</td>
+                        <td>C Programming, Engineering Mathematics, Basic Electronics</td>
+                    </tr>
+                    <tr>
+                        <td>2nd Year</td>
+                        <td>Core Logic</td>
+                        <td>Data Structures, Object-Oriented Programming (C++), Discrete Structures</td>
+                    </tr>
+                    <tr>
+                        <td>3rd Year</td>
+                        <td>Advanced System</td>
+                        <td>Database Management Systems, Operating Systems, Computer Networks</td>
+                    </tr>
+                    <tr>
+                        <td>4th Year</td>
+                        <td>Specialization & Projects</td>
+                        <td>Artificial Intelligence, Web Technologies, Capstone Project Implementation</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="achievements">
+            <h2>Department Achievements</h2>
+            <ul>
+                <li><strong>Hackathon Victory:</strong> Students bagged 1st place in the National Smart India Hackathon.</li>
+                <li><strong>Research Papers:</strong> Faculty members successfully published 15+ papers in recognized IEEE Scopus journals.</li>
+                <li><strong>Project Grant:</strong> Received an academic research grant for a student-led smart eco-water system dashboard.</li>
+            </ul>
+        </section>
+
+        <section id="placements">
+            <h2>Placement Statistics</h2>
+            <div class="grid">
+                <div class="card highlight">
+                    <h3>94%</h3>
+                    <p>Placement Ratio</p>
+                </div>
+                <div class="card highlight blue">
+                    <h3>18 LPA</h3>
+                    <p>Highest Package</p>
+                </div>
+                <div class="card highlight gray">
+                    <h3>6.5 LPA</h3>
+                    <p>Average Package</p>
+                </div>
+            </div>
+            <h3>Top Recruiters</h3>
+            <p>Tata Consultancy Services (TCS), Infosys, Capgemini, Tech Mahindra, and various startup ecosystems.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Computer Engineering Department | Built & Maintained via GitHub Pages</p>
+    </footer>
+
+    <script>
+        function filterFaculty() {
+            const searchInput = document.getElementById('facultySearch').value.toLowerCase();
+            const facultyCards = document.getElementsByClassName('faculty-member');
+
+            for (let i = 0; i < facultyCards.length; i++) {
+                const textContent = facultyCards[i].textContent.toLowerCase();
+                if (textContent.includes(searchInput)) {
+                    facultyCards[i].style.display = ""; 
+                } else {
+                    facultyCards[i].style.display = "none"; 
+                }
+            }
+        }
+
+        // Run as soon as page interactive fields compile
+        window.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('facultySearch').addEventListener('keyup', filterFaculty);
+        });
+    </script>
+</body>
+</html>
